@@ -1,7 +1,5 @@
 ## Suricata_Lab
 
-# Suricata Lab
-
 Laboratório de estudos utilizando Suricata IDS/IPS em ambiente virtualizado com Ubuntu Server, Kali Linux e VirtualBox.
 
 O projeto foi desenvolvido com foco em monitoramento de rede, análise de logs, detecção de varreduras utilizando Nmap e estudos de segurança de redes.
