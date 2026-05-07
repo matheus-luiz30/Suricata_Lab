@@ -34,3 +34,10 @@ suricata-lab/
     ├── Log_Ataque_Sesado.PNG
     ├── Log_Depois_do_Ataque.PNG
     └── Comando_log.md
+
+
+    ## Próximas Implementações
+
+- Estudos sobre integração de técnicas de Machine Learning aplicadas à detecção de intrusão
+- Análise de comportamento e padrões de tráfego em ambiente monitorado pelo Suricata
+- Expansão do laboratório para testes mais avançados de detecção
