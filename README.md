@@ -48,7 +48,6 @@ O projeto foi desenvolvido com foco em monitoramento de rede, análise de logs, 
 ## Logs Monitorados
 
 - `fast.log`
-- `eve.json`
 
 ---
 
